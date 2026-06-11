@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Shrinking Rolls, Rising Poverty: Free School Meal Eligibility Trends Across England, 2021/22 to 2025/26"
+authors:
+  - family-names: "Bhagat"
+    given-names: "Swapnil"
+year: 2026
+license: MIT
+repository-code: "https://github.com/Linpaws7/FSM-Eligibility-Analysis"
